@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"spr_controle",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"spr_controle",
+  "parent":{
+    "name":"Wall_Runner",
+    "path":"Wall_Runner.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

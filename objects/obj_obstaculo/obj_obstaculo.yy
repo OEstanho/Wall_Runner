@@ -1,17 +1,22 @@
 {
   "$GMObject":"",
   "%Name":"obj_obstaculo",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"obj_jogador","path":"objects/obj_jogador/obj_jogador.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "eventList":[],
   "managed":true,
   "name":"obj_obstaculo",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_controle","path":"objects/obj_controle/obj_controle.yy",},"propertyId":{"name":"obstaculo","path":"objects/obj_controle/obj_controle.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"True",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_controle","path":"objects/obj_controle/obj_controle.yy",},"propertyId":{"name":"controle","path":"objects/obj_controle/obj_controle.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"False",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_controle","path":"objects/obj_controle/obj_controle.yy",},"propertyId":{"name":"move","path":"objects/obj_controle/obj_controle.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"True",},
+  ],
   "parent":{
     "name":"02 Objetos",
     "path":"folders/02 Objetos.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_controle",
+    "path":"objects/obj_controle/obj_controle.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -29,7 +34,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_clt",
+    "path":"sprites/spr_clt/spr_clt.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

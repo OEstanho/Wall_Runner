@@ -9,12 +9,12 @@ if move
 		y += global.vel		
 	}
 	
-	if x > room_width/2
+	if x > room_height/2
 		{
 			image_angle = -180  image_yscale = -1	
 		}
 
-if y > room_width
+if y > room_height
 	{
 		instance_destroy(id)
 	}

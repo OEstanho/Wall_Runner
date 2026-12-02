@@ -21,3 +21,5 @@ if y > room_height
 
 show_debug_message("alarme 1 " + string(alarm[1]))
 show_debug_message("minha velocidade " + string(global.vel))
+
+

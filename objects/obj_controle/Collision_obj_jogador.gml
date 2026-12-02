@@ -1,6 +1,6 @@
 //show_message("Colisão detectada")
 
-global.vel += global.pontos*0.00005
+global.vel += global.pontos*0.00002
 
 if obstaculo	//se obstaculo for verdadeiro 
 	{

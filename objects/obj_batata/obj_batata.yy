@@ -5,10 +5,9 @@
   "managed":true,
   "name":"obj_batata",
   "overriddenProperties":[
-    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_controle","path":"objects/obj_controle/obj_controle.yy",},"propertyId":{"name":"obstaculo","path":"objects/obj_controle/obj_controle.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"False",},
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_controle","path":"objects/obj_controle/obj_controle.yy",},"propertyId":{"name":"pontos","path":"objects/obj_controle/obj_controle.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"100",},
-    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_controle","path":"objects/obj_controle/obj_controle.yy",},"propertyId":{"name":"controle","path":"objects/obj_controle/obj_controle.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"False",},
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_controle","path":"objects/obj_controle/obj_controle.yy",},"propertyId":{"name":"move","path":"objects/obj_controle/obj_controle.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"True",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_controle","path":"objects/obj_controle/obj_controle.yy",},"propertyId":{"name":"controle","path":"objects/obj_controle/obj_controle.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"False",},
   ],
   "parent":{
     "name":"02 Objetos",

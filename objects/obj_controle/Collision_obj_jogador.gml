@@ -1,7 +1,5 @@
 //show_message("Colisão detectada")
 
-global.vel += global.pontos*0.00002
-
 if obstaculo	//se obstaculo for verdadeiro 
 	{
 		instance_destroy(id)	//eu destruo a instacia do objeto

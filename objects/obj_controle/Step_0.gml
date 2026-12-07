@@ -1,12 +1,6 @@
-if global.vel > vel_max
- {
- 	global.vel = vel_max
- }
-
-
 if move
 	{		
-		y += global.vel		
+		y += min(vel+(global.pontos*0.00006),vel_max)
 	}
 	
 	if x > room_height/2
@@ -19,7 +13,7 @@ if y > room_height
 		instance_destroy(id)
 	}
 
-show_debug_message("alarme 1 " + string(alarm[1]))
-show_debug_message("minha velocidade " + string(global.vel))
+
+show_debug_message("minha velocidade " + string(min(vel+(global.pontos*0.00006),vel_max)))
 
 
